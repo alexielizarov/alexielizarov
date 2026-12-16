@@ -4,7 +4,7 @@
 
 I'm in Miami and I build AI agents and the tools around them. Mostly I care about getting models to do real work for hours without me, and knowing they didn't lie about it.
 
-- **[Agent Room](https://github.com/zl0yshad0w/agent-room)**: two agents from different labs, one builds and one reviews, and nothing is done until it passes checks written before the job started
+- **[Agent Room](https://github.com/alexielizarov/agent-room)**: two agents from different labs, one builds and one reviews, and nothing is done until it passes checks written before the job started
 - **[Sitefront Studio](https://sitefrontstudio.com)**: websites and follow up systems for contractors, where most of my tools get tested
 - Next: my own hardware, open weights, running the whole stack locally
 
